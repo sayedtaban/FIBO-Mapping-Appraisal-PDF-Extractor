@@ -286,3 +286,4 @@ class FIBOMapper:
             json.dump(fibo_data, f, indent=2, ensure_ascii=False)
         logger.info(f"FIBO data exported to {output_path}")
 
+
