@@ -149,3 +149,4 @@ class PDFExtractor:
             # If extraction fails, assume scanned
             return True
 
+
